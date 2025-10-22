@@ -1,5 +1,4 @@
 import "./globals.css";
-import "antd/dist/reset.css";
 import { ConfigProvider } from "antd";
 
 export const metadata = {
